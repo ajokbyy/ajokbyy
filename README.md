@@ -6,7 +6,7 @@
 
 ## **About Me:**
 
-I'm a Abhiraj Singh Chouhan(AJ)🔸Problem Solving🔸Open Source Contribution🔸Data Sci
+I'm a Abhiraj Singh Chouhan(AJ)🔸Problem Solving🔸ML Learner🔸Data Sci
 
 ### ⚙️ **Tech Stack**
 
